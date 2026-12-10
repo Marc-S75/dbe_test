@@ -1,2 +1,2 @@
 Hallo GitHub:D
-Das ist meine erste Änderung auf GitHub!
+Diese Zeile habe ich auf GitHub geändert.
