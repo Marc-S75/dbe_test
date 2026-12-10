@@ -1,2 +1,2 @@
 Hallo GitHub:D
-Das Zeile habe ich auf meinem Computer geändert.
+Die Zeile habe ich auf GitHub und meinem Computer geändert.
