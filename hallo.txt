@@ -1,0 +1,7 @@
+Hallo Git, schön dich zusehen! Heute lerne ich Merge-Konflikte.
+Dies ist meine erste Änderung!
+Das ist meine zweite Änderung!
+Wichtige Änderung in main.
+Neue Zeile aus meinem Feature-Branch.
+Kontakt: Max Mustermann
+
